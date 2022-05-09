@@ -1,3 +1,11 @@
+## Users
+
+Users can sign up, log in, or log in as a demo user
+* `GET /api/signup`
+* `GET /api/login`
+* `POST /api/signup`
+* `POST /api/login`
+
 ## Recipes
 
 This route gets all of the recipes in the database:
