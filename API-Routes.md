@@ -1,1 +1,2 @@
-api routes here:
+## Recipes
+"/" `method = "GET"`
