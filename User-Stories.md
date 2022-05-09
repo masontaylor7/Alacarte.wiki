@@ -17,7 +17,7 @@
 * U: As a logged in user I would like to be able to update a collection's information including it's title and image.
 * D: As a logged in user I would like to be able to delete my collections from my account.
 
-#Bonus Features
+# Bonus Features
 
 ## Comments
 * C: As a logged in user I would like to be able to create comments on recipes to express my thoughts on that recipe.
