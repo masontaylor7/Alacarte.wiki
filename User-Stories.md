@@ -31,4 +31,4 @@
 * D: As a logged in user I would like to be able to remove my like from a recipe.
 
 ## Search
-* C: I would like to be able to search recipes by name and category, even if I am not logged into an account.
+* I would like to be able to search recipes by name and category, even if I am not logged into an account.
